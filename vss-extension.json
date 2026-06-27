@@ -1,0 +1,36 @@
+{
+  "manifestVersion": 1,
+  "id": "UNIQUE_ID_OF_OUR_EXTENSION",
+  "publisher": "OUR_PUBLISHER_ID",
+  "version": "1.0.0",
+  "name": "NAME_OF_OUR_EXTENSION",
+  "description": "DESCRIPTION_OF_OUR_EXTENSION",
+  "public": false,
+  "categories": [
+    "Azure Pipelines"
+  ],
+  "targets": [
+    {
+      "id": "Microsoft.VisualStudio.Services"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "UNIQUE_ID_OF_OUR_CONTRIBUTION",
+      "type": "ms.azure-pipelines.pipeline-decorator",
+      "targets": [
+        "ms.azure-pipelines-agent-job.post-checkout-tasks"
+      ],
+      "properties": {
+        "template": "run-security-devops.yml"
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "run-security-devops.yml",
+      "addressable": true,
+      "contentType": "text/plain"
+    }
+  ]
+}

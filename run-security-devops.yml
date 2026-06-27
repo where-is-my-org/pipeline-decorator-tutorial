@@ -1,0 +1,24 @@
+steps:
+  - task: CmdLine@2
+    displayName: 'Injected - Check Branch Is Master'
+    env:
+      SOURCE_BRANCH: $(Build.SourceBranch)
+    inputs:
+      script: |
+        if [ "$SOURCE_BRANCH" = "refs/heads/master" ]; then
+          echo "Branch is master"
+        else
+          echo "Branch is not master: $SOURCE_BRANCH"
+        fi
+  - ${{ if ne(variables['user_input'], '') }}:
+    - task: CmdLine@2
+      displayName: 'Injected - Print Pipeline Variable'
+      env:
+        USER_INPUT: $[ coalesce(variables['user_input'], '') ]
+      inputs:
+        script: |
+          if [ -z "$USER_INPUT" ]; then
+            echo "No user_input"
+          else
+            echo "user_input = $USER_INPUT"
+          fi
