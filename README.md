@@ -69,24 +69,23 @@ Decorator 可以注入到每個 Pipeline Job 的不同位置，由設定中的 `
     - `vss-web-extension-sdk` 會被安裝到 `node_modules` 子目錄中，提供與擴充功能所嵌入頁面溝通所需的 JavaScript API
 
 - 安裝完成後，`package.json` 的相依套件區段應類似如下：
-
-```json
-{
-  "name": "pipeline-decorator",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "vss-web-extension-sdk": "^5.141.0"
-  }
-}
-```
+    ```json
+    {
+    "name": "pipeline-decorator",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "vss-web-extension-sdk": "^5.141.0"
+    }
+    }
+    ```
 
 ### 步驟 3：建立 `vss-extension.json`
 
@@ -229,7 +228,7 @@ Decorator 可以注入到每個 Pipeline Job 的不同位置，由設定中的 `
 ### 步驟 3：上傳擴充功能
 - 前往 Visual Studio Marketplace 的[管理頁面](https://marketplace.visualstudio.com/manage)
 - 在上方水平列選擇 **New extension** > **Azure DevOps**
-![alt text](image/new-ado-extension.png)
+<img src="image/new-ado-extension.png" alt="alt text" width="400" />
 - 拖放或選取你在打包步驟產生的 `.vsix` 檔案，然後點選 **Upload**
 ![alt text](image/upload-vss.png)
 - 系統會開始驗證程序，若一切正確會出現綠色勾號與儲存選項
@@ -242,7 +241,7 @@ Decorator 可以注入到每個 Pipeline Job 的不同位置，由設定中的 `
     - 📌 **注意**：擴充功能只會分享給你指定的組織，僅能安裝到該根組織，若要分享給其他組織，重複此步驟即可
 
 ### 步驟 5：安裝擴充功能
-- 再次點選名稱後方的 **…**，這次選擇 **View Extension**。
+- 再次點選名稱後方的 **…**，這次選擇 **View Extension**
 - 點選 **Get it free** 按鈕，將擴充功能安裝到你的 `Azure DevOps Organization`
 
 ### 步驟 6：驗證安裝結果
@@ -253,7 +252,7 @@ Decorator 可以注入到每個 Pipeline Job 的不同位置，由設定中的 `
 ## 五、測試 Decorator
 - 建立一個簡單的 Pipeline
 - 在 Pipeline YAML 中加入一個自訂變數 `user_input`，並給定一個值
-    ![alt text](image/user_input.png)
+    <img src="image/user_input.png" alt="alt text" width="400" />
 - 執行該 Pipeline
 - 在 Pipeline 執行畫面左側的任務清單中，應可看到被注入的任務
     ![alt text](image/check-inject-exist.png)
