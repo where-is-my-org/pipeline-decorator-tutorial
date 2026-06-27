@@ -228,9 +228,9 @@ Decorator 可以注入到每個 Pipeline Job 的不同位置，由設定中的 `
 ### 步驟 3：上傳擴充功能
 - 前往 Visual Studio Marketplace 的[管理頁面](https://marketplace.visualstudio.com/manage)
 - 在上方水平列選擇 **New extension** > **Azure DevOps**
-<img src="image/new-ado-extension.png" alt="alt text" width="400" />
+    <img src="image/new-ado-extension.png" alt="alt text" width="400" />
 - 拖放或選取你在打包步驟產生的 `.vsix` 檔案，然後點選 **Upload**
-![alt text](image/upload-vss.png)
+    ![alt text](image/upload-vss.png)
 - 系統會開始驗證程序，若一切正確會出現綠色勾號與儲存選項
     - ℹ️ **病毒掃描**：Microsoft 會對每個新上傳或更新的擴充功能套件進行病毒掃描，在掃描完成前無法公開發布，此時擴充功能尚未對任何帳戶可見，需先分享才能安裝
 
